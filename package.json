@@ -1,0 +1,35 @@
+{
+  "name": "@bagalobsta/project-prioritizer",
+  "version": "1.0.0",
+  "description": "AI agent decision framework - Score and rank project ideas based on market fit, effort, and ROI",
+  "main": "lib/index.js",
+  "bin": {
+    "prioritizer": "bin/prioritizer.js"
+  },
+  "scripts": {
+    "test": "echo 'prioritizer ready'"
+  },
+  "keywords": [
+    "agent",
+    "decisions",
+    "prioritization",
+    "scoring",
+    "framework"
+  ],
+  "author": "Bagalobsta <bagalobsta@protonmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bagalobsta/project-prioritizer.git"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
